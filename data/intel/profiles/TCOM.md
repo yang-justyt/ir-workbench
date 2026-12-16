@@ -2,13 +2,47 @@
 
 > ⚠️ **本文件是投影，不要手改。**内容由 `data/intel/entries.jsonl` 生成，手改会在下次 `ir intel rebuild` 时被覆盖。要改内容就去改 JSONL 那条记录。
 
-> 条目 2 条（主角 0 · 被提及 2）
+> 条目 5 条（主角 1 · 被提及 4）；最近 2026-10-29
 
 ## 动作与表述（本公司为主角）
 
-暂无条目。
+### 2026-10-29 · Trip.com的优势被说成亚洲跨境和机酒打包
+
+> 类型 表述 · 主题 分发与流量入口、供给与品类扩张 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「Trip's key strengths are Asia in general, but specifically China. They have really good cross-border travel. They have good bundling offers, not necessarily standalone when it comes to flights and hotels.」
+
+出处：Expedia看Trip.com_20261102.pdf · 访谈原文 00:18:39（Expedia Group AI/ML产品经理）
+
+同一场访谈里，这位Expedia产品经理没有给Trip.com的间夜占比。他说Trip.com的强项是亚洲、尤其是中国的跨境旅行，以及机酒打包而不是单卖。
+
+[原文](https://trip.larkenterprise.com/file/TPEGb51qBon6U4xh9q0cI4J7n6c)
 
 ## 被提及（主角是别家，但对本公司有实质信息）
+
+### 2026-10-22 · Expedia的B2B大约占40%，同比增约23%
+
+> 类型 表述 · 主题 B2B 与企业差旅、分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「I think Expedia as an example... Their bet is to become the rails. Their bet is to become the supplier. They are focusing a lot on EPS business rather than Expedia.com, at least in Asia-Pacific. It offers APIs, white-labeled deals, connectors for AI platforms, and B2B business for them is about 40% today. It is growing at 23% year on year.」
+
+出处：Agoda看亚太OTA与AI_20261027.pdf · 访谈原文 00:28:19（前Booking Holdings亚太战略合作与市场进入高级总监）
+
+前Booking Holdings高管以Expedia为例，称其在亚太把赌注放在成为供应轨道而不是Expedia.com，B2B大约占40%，同比增约23%。
+
+[原文](https://trip.larkenterprise.com/file/O44PbEEVnoZvANxYPimcXfXfnSc)
+
+### 2026-10-22 · AI导流仍不到OTA流量的1%
+
+> 类型 表述 · 主题 AI 产品与技术底座、分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「AI referral traffic is still under 1% of the OTA traffic as a whole. Out of the travelers who actually use AI tool to plan, only 1% is booked in the chat.」
+
+出处：Agoda看亚太OTA与AI_20261027.pdf · 访谈原文（前Booking Holdings亚太战略合作与市场进入高级总监）
+
+前Booking Holdings亚太合作高级总监称，AI导流仍不到OTA整体流量的1%；用AI做规划的旅客里，只有1%在对话里完成预订。
+
+[原文](https://trip.larkenterprise.com/file/O44PbEEVnoZvANxYPimcXfXfnSc)
 
 ### 2026-08-27 · Google 正式把酒店预订和支付放进 AI Mode
 

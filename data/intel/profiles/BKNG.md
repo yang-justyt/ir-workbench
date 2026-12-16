@@ -2,9 +2,81 @@
 
 > ⚠️ **本文件是投影，不要手改。**内容由 `data/intel/entries.jsonl` 生成，手改会在下次 `ir intel rebuild` 时被覆盖。要改内容就去改 JSONL 那条记录。
 
-> 条目 39 条（主角 34 · 被提及 5）；最近 2026-08-22
+> 条目 49 条（主角 40 · 被提及 9）；最近 2026-11-02
 
 ## 动作与表述（本公司为主角）
+
+### 2026-11-02 · Booking与Expedia业绩会称AI代理来源低于1%
+
+> 类型 表述 · 主题 AI 产品与技术底座、分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「It's both Booking and Expedia, and their earnings said less than 1% or early adopting, and they are excited about it.」
+
+出处：Cloudbeds_AI与OTA_20261116.pdf · 访谈原文 00:27:26（Cloudbeds首席执行官兼联合创始人）
+
+Cloudbeds首席执行官转述Booking与Expedia的业绩会：AI代理发起的流量不到1%，或仍处早期采用。他同时说94%的酒店还不能被大模型找到。
+
+[原文](https://trip.larkenterprise.com/file/Zk1yb6PSFo5OU1x81Wsc5cWznJg)
+
+### 2026-10-29 · Booking的Genius会员约占间夜50%–55%
+
+> 类型 表述 · 主题 忠诚度与会员、财务表现与指引 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「They have that loyalty program, what they call Genius. Those customers alone account for about a high share of about 50%-55% of room nights.」
+
+出处：Expedia看Trip.com_20261102.pdf · 访谈原文（Expedia Group AI/ML产品经理）
+
+同一位Expedia产品经理称，Booking的Genius会员大约贡献50%–55%的间夜。他没有给这句配一个季度。
+
+[原文](https://trip.larkenterprise.com/file/TPEGb51qBon6U4xh9q0cI4J7n6c)
+
+### 2026-10-29 · Booking手机应用预订约占间夜的百分之六十出头
+
+> 类型 表述 · 主题 分发与流量入口、财务表现与指引 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「I think it was in Q2 this year. They mentioned that their mobile app booking was in the high 60% range for room nights.」
+
+出处：Expedia看Trip.com_20261102.pdf · 访谈原文（Expedia Group AI/ML产品经理）
+
+Expedia的AI/ML产品经理转述Booking：今年二季度手机应用预订占间夜的百分之六十出头。这是Booking的间夜结构，不是Trip.com的。
+
+[原文](https://trip.larkenterprise.com/file/TPEGb51qBon6U4xh9q0cI4J7n6c)
+
+### 2026-10-22 · 若OTA退成数据层，费率或从4%–6%降到1%–2%
+
+> 类型 表述 · 主题 费率佣金与业主商户经济、AI 产品与技术底座 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「An OTA then becomes a data layer on that 1% to 2% fee, which in the past they used to be able to take 4%-6%. That is leaving around a very small amount of money, which is about $8 if it is a $1,000 booking for the OTAs.」
+
+出处：Agoda看亚太OTA与AI_20261027.pdf · 访谈原文（前Booking Holdings亚太战略合作与市场进入高级总监）
+
+前Booking Holdings高管设想：OTA若变成数据层，费率可能落到1%–2%，而过去能收到4%–6%。按他的例子，1000美元订单只剩约8美元。这是假设，不是当前报表佣金。
+
+[原文](https://trip.larkenterprise.com/file/O44PbEEVnoZvANxYPimcXfXfnSc)
+
+### 2026-10-22 · 用AI规划的旅客里约1%在对话中下单
+
+> 类型 表述 · 主题 AI 产品与技术底座 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「Out of the travelers who actually use AI tool to plan, only 1% is booked in the chat.」
+
+出处：Agoda看亚太OTA与AI_20261027.pdf · 访谈原文（前Booking Holdings亚太战略合作与市场进入高级总监）
+
+同一位前Booking Holdings高管称，真正用AI工具做行程规划的旅客里，只有1%在对话里完成预订。
+
+[原文](https://trip.larkenterprise.com/file/O44PbEEVnoZvANxYPimcXfXfnSc)
+
+### 2026-10-22 · AI导流仍不到OTA流量的1%
+
+> 类型 表述 · 主题 AI 产品与技术底座、分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「AI referral traffic is still under 1% of the OTA traffic as a whole. Out of the travelers who actually use AI tool to plan, only 1% is booked in the chat.」
+
+出处：Agoda看亚太OTA与AI_20261027.pdf · 访谈原文（前Booking Holdings亚太战略合作与市场进入高级总监）
+
+前Booking Holdings亚太合作高级总监称，AI导流仍不到OTA整体流量的1%；用AI做规划的旅客里，只有1%在对话里完成预订。
+
+[原文](https://trip.larkenterprise.com/file/O44PbEEVnoZvANxYPimcXfXfnSc)
 
 ### 2026-08-22 · Booking 对 Kayak 计提 4.57 亿美元减值，比价这一层被 AI 答案挤了通道
 
@@ -335,6 +407,54 @@ BKNG将Transformation Program预计年化节省目标从约5.5亿美元上调至
 2026Q2，BKNG merchant gross bookings约占总gross bookings的73%，同比提升约4个百分点；管理层将支付平台视为Connected Trip的基础设施。
 
 ## 被提及（主角是别家，但对本公司有实质信息）
+
+### 2026-11-02 · 酒店技术平台向酒店收取15%–20%，Google点击成本5%–10%
+
+> 类型 表述 · 主题 费率佣金与业主商户经济、分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「I know for a fact that I have booking, buying clicks on Google for 5%-10% and still charging 15%-20% to my hotels.」
+
+出处：Cloudbeds_AI与OTA_20261116.pdf · 访谈原文 00:26:01（Cloudbeds首席执行官兼联合创始人）
+
+Cloudbeds首席执行官称，他以5%–10%的成本在Google买点击，仍向酒店收取15%–20%，差额留在平台。
+
+[原文](https://trip.larkenterprise.com/file/Zk1yb6PSFo5OU1x81Wsc5cWznJg)
+
+### 2026-11-02 · 独立酒店约64%的预订流向OTA
+
+> 类型 表述 · 主题 分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「That means I need to go and fight for the 64% of all bookings that independent hotels lose to an OTA.」
+
+出处：Cloudbeds_AI与OTA_20261116.pdf · 访谈原文（Cloudbeds首席执行官兼联合创始人）
+
+Cloudbeds首席执行官称，独立酒店大约64%的预订流向OTA，这是要抢回来的部分。
+
+[原文](https://trip.larkenterprise.com/file/Zk1yb6PSFo5OU1x81Wsc5cWznJg)
+
+### 2026-10-29 · Trip.com的优势被说成亚洲跨境和机酒打包
+
+> 类型 表述 · 主题 分发与流量入口、供给与品类扩张 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「Trip's key strengths are Asia in general, but specifically China. They have really good cross-border travel. They have good bundling offers, not necessarily standalone when it comes to flights and hotels.」
+
+出处：Expedia看Trip.com_20261102.pdf · 访谈原文 00:18:39（Expedia Group AI/ML产品经理）
+
+同一场访谈里，这位Expedia产品经理没有给Trip.com的间夜占比。他说Trip.com的强项是亚洲、尤其是中国的跨境旅行，以及机酒打包而不是单卖。
+
+[原文](https://trip.larkenterprise.com/file/TPEGb51qBon6U4xh9q0cI4J7n6c)
+
+### 2026-10-22 · Expedia的B2B大约占40%，同比增约23%
+
+> 类型 表述 · 主题 B2B 与企业差旅、分发与流量入口 · 来源 AlphaSense Expert Insights · **内部**
+
+原话：「I think Expedia as an example... Their bet is to become the rails. Their bet is to become the supplier. They are focusing a lot on EPS business rather than Expedia.com, at least in Asia-Pacific. It offers APIs, white-labeled deals, connectors for AI platforms, and B2B business for them is about 40% today. It is growing at 23% year on year.」
+
+出处：Agoda看亚太OTA与AI_20261027.pdf · 访谈原文 00:28:19（前Booking Holdings亚太战略合作与市场进入高级总监）
+
+前Booking Holdings高管以Expedia为例，称其在亚太把赌注放在成为供应轨道而不是Expedia.com，B2B大约占40%，同比增约23%。
+
+[原文](https://trip.larkenterprise.com/file/O44PbEEVnoZvANxYPimcXfXfnSc)
 
 ### 2026-08-27 · Google 正式把酒店预订和支付放进 AI Mode
 
