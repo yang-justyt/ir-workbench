@@ -1105,7 +1105,7 @@
             <div class="chart-grid">
                 <div class="chart-card">
                     <div class="chart-header">
-                        <div class="chart-title" id="i18n-chart-q-trend">Q1 → Q2 月度趋势变化（核心指标同比）</div>
+                        <div class="chart-title" id="i18n-chart-q-trend">Q1 → Q3 月度趋势变化（核心指标同比）</div>
                         <button class="chart-download" onclick="downloadChart('quarterly-trend')">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                         <span class="dl-text">下载图片</span>
@@ -1115,7 +1115,7 @@
                 </div>
                 <div class="chart-card">
                     <div class="chart-header">
-                        <div class="chart-title" id="i18n-chart-q-compare">Q1 vs Q2 对比（Q2 为 4–6 月各月同比平均）</div>
+                        <div class="chart-title" id="i18n-chart-q-compare">Q2 vs Q3 对比（Q3 为 7–9 月各月同比平均）</div>
                         <button class="chart-download" onclick="downloadChart('quarterly-compare')">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                         <span class="dl-text">下载图片</span>
@@ -1729,6 +1729,12 @@
                     { id: 'q-shade-3', left: xQ2End, right: xQ3End, color: 'rgba(8,34,86,0.04)' },
                     { id: 'q-shade-4', left: xQ3End, right: xRight, color: 'rgba(38,88,253,0.06)' },
                 ];
+                const labels = [
+                    { id: 'q1-label', text: 'Q1', fill: C.c02, left: (xLeft + xQ1End) / 2 },
+                    { id: 'q2-label', text: 'Q2', fill: C.c03, left: (xQ1End + xQ2End) / 2 },
+                    { id: 'q3-label', text: 'Q3', fill: C.c02, left: (xQ2End + xQ3End) / 2 },
+                    { id: 'q4-label', text: 'Q4', fill: C.c03, left: (xQ3End + xRight) / 2 },
+                ];
                 chart.setOption({
                     graphic: [
                         ...shades.map(s => ({
@@ -1740,24 +1746,15 @@
                             silent: true,
                             z: 0,
                         })),
-                        {
-                            id: 'q1-label',
+                        ...labels.map(s => ({
+                            id: s.id,
                             type: 'text',
-                            style: { text: 'Q1', fill: C.c02, fontSize: 13, fontWeight: 700, textAlign: 'center' },
-                            left: (xLeft + xQ1End) / 2,
+                            style: { text: s.text, fill: s.fill, fontSize: 13, fontWeight: 700, textAlign: 'center' },
+                            left: s.left,
                             top: rect.y - 22,
                             silent: true,
                             z: 100,
-                        },
-                        {
-                            id: 'q2-label',
-                            type: 'text',
-                            style: { text: 'Q2', fill: C.c03, fontSize: 13, fontWeight: 700, textAlign: 'center' },
-                            left: (xQ1End + xQ2End) / 2,
-                            top: rect.y - 22,
-                            silent: true,
-                            z: 100,
-                        },
+                        })),
                     ],
                 });
             } catch (e) { /* ignore layout races */ }
@@ -1797,39 +1794,80 @@
             return q[key] || q[key + 'partial'] || {};
         }
 
+        function quarterPair() {
+            const order = ['q1', 'q2', 'q3', 'q4'];
+            const present = order.filter(key => {
+                const q = quarterData(key);
+                return Object.values(q).some(v => v != null);
+            });
+            const latest = present[present.length - 1] || 'q1';
+            const prior = present.length > 1 ? present[present.length - 2] : latest;
+            return { prior, latest, first: present[0] || 'q1' };
+        }
+
+        function quarterMonthSpan(key) {
+            return { q1: '1–3', q2: '4–6', q3: '7–9', q4: '10–12' }[key] || '';
+        }
+
+        function setQuarterChartTitles() {
+            const { prior, latest, first } = quarterPair();
+            const trend = document.getElementById('i18n-chart-q-trend');
+            const compare = document.getElementById('i18n-chart-q-compare');
+            const span = quarterMonthSpan(latest);
+            if (trend) {
+                trend.textContent = currentLang === 'zh'
+                    ? (first.toUpperCase() + ' → ' + latest.toUpperCase() + ' 月度趋势变化（核心指标同比）')
+                    : (first.toUpperCase() + ' → ' + latest.toUpperCase() + ' monthly trend (core metrics YoY)');
+            }
+            if (compare) {
+                compare.textContent = currentLang === 'zh'
+                    ? (prior.toUpperCase() + ' vs ' + latest.toUpperCase() + ' 对比（' + latest.toUpperCase() + ' 为 ' + span + ' 月各月同比平均）')
+                    : (prior.toUpperCase() + ' vs ' + latest.toUpperCase() + ' (' + latest.toUpperCase() + ' = ' + span + ' monthly YoY average)');
+            }
+        }
+
         function renderQuarterlyCompare() {
             const c = getChart('quarterly-compare');
             const metrics = currentLang === 'zh'
                 ? ['国内酒店\nRevPAR', '国内航空\n客运量', '铁路\n客运量', '国际客运\n(三大航)']
                 : ['Domestic hotel\nRevPAR', 'Domestic air\npax', 'Railway\npax', 'Intl pax\n(Big3)'];
-            const q1 = quarterData('q1');
-            const q2 = quarterData('q2');
-            const q1Vals = [q1.hotelRevPAR, q1.domAviationCAAC, q1.railway, q1.intlAviationBig3];
-            const q2Vals = [q2.hotelRevPAR, q2.domAviationCAAC, q2.railway, q2.intlAviationBig3];
-            const q1Color = C.c02;
-            const q2Color = C.c03;
+            const { prior, latest } = quarterPair();
+            const priorQ = quarterData(prior);
+            const latestQ = quarterData(latest);
+            const priorVals = [priorQ.hotelRevPAR, priorQ.domAviationCAAC, priorQ.railway, priorQ.intlAviationBig3];
+            const latestVals = [latestQ.hotelRevPAR, latestQ.domAviationCAAC, latestQ.railway, latestQ.intlAviationBig3];
+            const priorColor = C.c02;
+            const latestColor = C.c03;
+            const span = quarterMonthSpan(latest);
+            const priorSpan = quarterMonthSpan(prior);
 
             const series = withHoverFocus([
                 {
-                    name: 'Q1', type: 'bar',
-                    data: q1Vals.map(v => ({
+                    name: currentLang === 'zh'
+                        ? (prior.toUpperCase() + '（' + priorSpan + '月均值）')
+                        : (prior.toUpperCase() + ' (' + priorSpan + ' avg)'),
+                    type: 'bar',
+                    data: priorVals.map(v => ({
                         value: v,
-                        itemStyle: barItemStyleForSign(q1Color, v),
+                        itemStyle: barItemStyleForSign(priorColor, v),
                     })),
                     barWidth: '28%',
                     barGap: '20%',
-                    itemStyle: { color: q1Color },
+                    itemStyle: { color: priorColor },
                     label: { show: true, position: 'outside', formatter: p => pctLabel(p.value), color: 'rgba(8,34,86,0.55)', fontSize: 11 },
                     markLine: extremaMarkLine(null, null, true),
                 },
                 {
-                    name: currentLang==='zh' ? 'Q2（4–6月均值）' : 'Q2 (Apr–Jun avg)', type: 'bar',
-                    data: q2Vals.map(v => ({
+                    name: currentLang === 'zh'
+                        ? (latest.toUpperCase() + '（' + span + '月均值）')
+                        : (latest.toUpperCase() + ' (' + span + ' avg)'),
+                    type: 'bar',
+                    data: latestVals.map(v => ({
                         value: v,
-                        itemStyle: barItemStyleForSign(q2Color, v),
+                        itemStyle: barItemStyleForSign(latestColor, v),
                     })),
                     barWidth: '28%',
-                    itemStyle: { color: q2Color },
+                    itemStyle: { color: latestColor },
                     label: { show: true, position: 'outside', formatter: p => pctLabel(p.value), color: 'rgba(8,34,86,0.55)', fontSize: 11 },
                 },
             ]);
@@ -2443,6 +2481,7 @@
                 q.intlCapacity,
                 t('vs2019')
             );
+            if (typeof setQuarterChartTitles === 'function') setQuarterChartTitles();
         }
 
         function initAll() {
