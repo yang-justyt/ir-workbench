@@ -2,9 +2,17 @@
 
 > ⚠️ **本文件是投影，不要手改。**内容由 `data/intel/entries.jsonl` 生成，手改会在下次 `ir intel rebuild` 时被覆盖。要改内容就去改 JSONL 那条记录。
 
-> 条目 49 条（主角 40 · 被提及 9）；最近 2026-11-02
+> 条目 50 条（主角 41 · 被提及 9）；最近 2026-12-14
 
 ## 动作与表述（本公司为主角）
+
+### 2026-12-14 · Booking.com 与 Expedia 接入 Instinct，美国用户可在对话里订酒店
+
+> 类型 动作 · 主题 分发与流量入口、AI 产品与技术底座 · 来源 PhocusWire
+
+PhocusWire 12 月 14 日报道，Instinct 当天接入 Booking.com 和 Expedia，美国用户可以在这个短信助手里预订酒店。Booking.com 新闻稿写明，目前只开放酒店，首批仅限美国，Instinct 本身仍是邀请制；预付房价通过 Stripe 链接付款，交易由 Booking.com 承接并负责售后，到店付房价仍要跳回 Booking.com 完成。Expedia 对 PhocusWire 说，用户关联账户后可以拿到会员价。酒店搜索和成交开始离开 OTA 自己的页面，订单仍由接入的平台履约。
+
+[原文](https://www.phocuswire.com/news/technology/instinct-launches-text-to-book-hotel-integration-booking-expedia)
 
 ### 2026-11-02 · Booking与Expedia业绩会称AI代理来源低于1%
 

@@ -2,9 +2,25 @@
 
 > ⚠️ **本文件是投影，不要手改。**内容由 `data/intel/entries.jsonl` 生成，手改会在下次 `ir intel rebuild` 时被覆盖。要改内容就去改 JSONL 那条记录。
 
-> 条目 44 条（主角 41 · 被提及 3）；最近 2026-08-29
+> 条目 46 条（主角 43 · 被提及 3）；最近 2026-12-15
 
 ## 动作与表述（本公司为主角）
+
+### 2026-12-15 · Airbnb 与汉莎集团 Miles & More 开通全球里程合作
+
+> 类型 动作 · 主题 忠诚度与会员 · 来源 Airbnb
+
+Airbnb 12 月 15 日宣布，与汉莎集团 Miles & More 启动全球合作，当天起会员可在全球 Airbnb 住宿及部分体验、服务上累积里程。新闻稿写明，会员每消费 1 欧元积 1 英里，需从 Miles & More 网站进入并关联 Airbnb 账户，里程通常在入住后约两周到账。Miles & More 覆盖汉莎、瑞士航空、奥地利航空等 13 家航司，会员超过 3900 万。民宿订单被接进欧洲最大的常旅客计划，住宿消费开始给航司里程账户导流。
+
+[原文](https://news.airbnb.com/airbnb-and-lufthansa-group-miles-more-announce-global-partnership-more-than-39-million-members-can-now-earn-miles-on-airbnb-worldwide)
+
+### 2026-12-02 · Airbnb 把度假村日通票扩到100多个市场
+
+> 类型 动作 · 主题 供给与品类扩张 · 来源 Skift
+
+Skift 12 月 2 日独家报道，ResortPass 与 Airbnb 的合作从 20 个目的地试点扩到美国、墨西哥、加拿大和加勒比的 100 多个市场，客人可以在 Airbnb 应用里买酒店和度假村的泳池、水疗、卡巴纳和躺椅。试点期间日通票只卖给已经订了住宿的客人；Skift 称不必先订住宿的规则从 11 月下旬开始，本周新公布的是覆盖范围。据 ResortPass 说，试点里客人在 680 多家物业买过日通票，多数离住所只有几英里。这是单一行业媒体的独家，民宿平台开始把酒店的非客房设施拆出来卖，买的人不必先住在 Airbnb。
+
+[原文](https://skift.com/2026/12/02/airbnb-expands-resortpass-deal-to-100-markets-no-stay-needed-exclusive)
 
 ### 2026-08-29 · Airbnb 小范围测试自带客源低佣金链接
 

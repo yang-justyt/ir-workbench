@@ -2,9 +2,17 @@
 
 > ⚠️ **本文件是投影，不要手改。**内容由 `data/intel/entries.jsonl` 生成，手改会在下次 `ir intel rebuild` 时被覆盖。要改内容就去改 JSONL 那条记录。
 
-> 条目 60 条（主角 47 · 被提及 13）；最近 2026-11-02
+> 条目 62 条（主角 48 · 被提及 14）；最近 2026-12-14
 
 ## 动作与表述（本公司为主角）
+
+### 2026-12-14 · Booking.com 与 Expedia 接入 Instinct，美国用户可在对话里订酒店
+
+> 类型 动作 · 主题 分发与流量入口、AI 产品与技术底座 · 来源 PhocusWire
+
+PhocusWire 12 月 14 日报道，Instinct 当天接入 Booking.com 和 Expedia，美国用户可以在这个短信助手里预订酒店。Booking.com 新闻稿写明，目前只开放酒店，首批仅限美国，Instinct 本身仍是邀请制；预付房价通过 Stripe 链接付款，交易由 Booking.com 承接并负责售后，到店付房价仍要跳回 Booking.com 完成。Expedia 对 PhocusWire 说，用户关联账户后可以拿到会员价。酒店搜索和成交开始离开 OTA 自己的页面，订单仍由接入的平台履约。
+
+[原文](https://www.phocuswire.com/news/technology/instinct-launches-text-to-book-hotel-integration-booking-expedia)
 
 ### 2026-11-02 · Booking与Expedia业绩会称AI代理来源低于1%
 
@@ -471,6 +479,14 @@ Expedia 成为 Allegiant 首个授权 OTA 合作方，双方签署 12 个月独�
 前Expedia商业运营VP估计B2C平均佣金约15%–20%，并称Rapid API因需与伙伴分成而利润率更低。未说明酒店、地区、交易类型和统计期。
 
 ## 被提及（主角是别家，但对本公司有实质信息）
+
+### 2026-12-03 · Vrbo 将默认打开跨平台跟价
+
+> 类型 动作 · 主题 费率佣金与业主商户经济、分发与流量入口 · 来源 Skift
+
+Skift 12 月 3 日报道，Vrbo 已用邮件通知房东：12 月 16 日起，如果同一房源在其他网站更便宜，Vrbo 会自动把本站价格调低。房东默认加入，要退出须在 12 月 15 日前操作，可以全部房源退出，也可以只退单套。Expedia 发言人向 Skift 确认，面向客人的价格只有在其他平台出现同一房源的更低合格价格时才会调整，首批对象是个人房东，不是物业托管公司。条款没有写明比对哪些网站，也没有写税费和折扣怎么处理。平台用默认开启的跟价把跨站低价收回自己的页面，房东自己的网站如果更低，也会被跟下去。
+
+[原文](https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program)
 
 ### 2026-11-02 · 独立酒店约64%的预订流向OTA
 
