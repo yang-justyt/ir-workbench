@@ -19,7 +19,7 @@ IR_workbench/
 │
 ├── router/ROUTER.md        # 意图路由表：人说什么 → 走哪个域
 ├── workbench/              # Control Plane（Agent 的手，不是人的入口）
-│   ├── domains.py          #   九个域的注册表（ADR 0003 的可执行版本）
+│   ├── domains.py          #   十个域的注册表（ADR 0003 的可执行版本）
 │   ├── paths.py            #   全部路径只在这里定义一次
 │   ├── lifecycle.py        #   过期文件扫描与安全删除
 │   ├── hygiene.py          #   换行符 + 过期清理入口

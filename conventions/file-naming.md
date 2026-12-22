@@ -32,6 +32,7 @@ Airline Data_MMDD.xlsx        # 航空月度底表
 | `expert-calls` | 运行时刻 | `20260822-143015` |
 | `peers-model` | 公司-期间 | `BKNG-26Q2` |
 | `shareholder-list` | 有效日 | `2026-08-31` |
+| `open-jobs` | 快照日 | `2026-12-21` |
 | `sellside-research` | 无 | `inputs/sellside-research/`（不建期次目录） |
 
 怎么把文件放进去、什么能删，见 [file-lifecycle.md](file-lifecycle.md)。

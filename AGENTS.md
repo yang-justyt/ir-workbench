@@ -50,9 +50,9 @@ ir domains     # 有哪些域
 
 `ir` 与 `py -m workbench` 等价。
 
-## 当前九域
+## 当前十域
 
-九个域都挂在统一入口，清单见 [docs/CAPABILITIES.md](docs/CAPABILITIES.md)。
+十个域都挂在统一入口，清单见 [docs/CAPABILITIES.md](docs/CAPABILITIES.md)。
 文件放哪、过期怎么清：[conventions/file-lifecycle.md](conventions/file-lifecycle.md)。
 **不要把旧仓再嵌进工作台根目录。** 迁入记录只给维护人看：[docs/MIGRATION.md](docs/MIGRATION.md)。
 

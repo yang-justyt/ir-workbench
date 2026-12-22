@@ -5,6 +5,8 @@
 >
 > **增补（2026-09-04）**：第九个域 `shareholder-list`，见 [ADR 0010](0010-shareholder-list-module.md)。
 > 代码、SKILL、母版与市值都在 `modules/shareholder_list/`，入口只有 `ir shareholder-list`。
+>
+> **增补（2026-12-22）**：第十个域 `open-jobs`，见 [ADR 0015](0015-open-jobs-module.md)。
 
 - 状态：**Accepted**（2026-08-22）
 - 日期：2026-08-22

@@ -56,7 +56,7 @@ class TestDomainContract(unittest.TestCase):
         self.assertEqual(domain.period_kind, "data_date")
         self.assertTrue(domain.validate_period("2026-08-31"))
         self.assertFalse(domain.validate_period("2026/08/31"))
-        self.assertEqual(len(DOMAINS), 9)
+        self.assertEqual(len(DOMAINS), 10)
 
     def test_skill_and_cli_exist(self):
         from workbench.domain_state import probe

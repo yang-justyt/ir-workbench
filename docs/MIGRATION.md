@@ -65,7 +65,7 @@
 
 - `workbench/` —— `paths` / `config` / `doctor` / `status` / `manifest` / `result` / `domains` / `cli`
 - 四态结果语义：`success` / `partial` / `blocked` / `failed`，含退出码映射
-- 域注册表：最初规划八个域；`peers-appendix` 退役后由 `peers-model` 补回第八个域；`shareholder-list` 为第九个域（ADR 0010）。定位、节奏、周期键与验收状态在 `workbench/domains.py` 定义一次
+- 域注册表：最初规划八个域；`peers-appendix` 退役后由 `peers-model` 补回第八个域；`shareholder-list` 为第九个域（ADR 0010）；`open-jobs` 为第十个域（ADR 0015）。定位、节奏、周期键与验收状态在 `workbench/domains.py` 定义一次
 - manifest 索引 = 域 + 周期键，含输入输出 SHA-256 留痕
 - 工作簿显式配置，`config candidates` 只列候选、**不代选**
 - `router/ROUTER.md` 意图路由表

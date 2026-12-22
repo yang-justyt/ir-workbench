@@ -1,4 +1,4 @@
-"""九个域的注册表。
+"""十个域的注册表。
 
 这是 ADR 0003 的可执行版本：域的划分、对外/内部定位、节奏与周期键语义
 都在这里定义一次，其余代码不得另行硬编码域名。
@@ -190,6 +190,17 @@ DOMAINS: dict[str, Domain] = {
         origin="交接包 update-shareholder-list（原独立仓 shareholder_list）",
         validation_state="partial",
         validation_note="锁定重建 2026/08/31 已通过（validate.ok、audit n=0）；下一次新切仍需用户明确有效日后再跑。",
+    ),
+    "open-jobs": Domain(
+        key="open-jobs",
+        zh="携程在招岗位底稿",
+        facing="internal",
+        cadence="每月 21 日",
+        period_kind="data_date",
+        summary="官方招聘站当天仍开放岗位。下一期起按职位编号算新出现、已关闭和仍开放。",
+        origin="2026-12-21 外部观察底稿",
+        validation_state="partial",
+        validation_note="第一期 2026-12-21 已入库。飞书写入须听到「确认更新飞书底稿」。",
     ),
 }
 

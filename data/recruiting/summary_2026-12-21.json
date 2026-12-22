@@ -1,0 +1,356 @@
+{
+  "snapshotAtUtc": "2026-12-21T08:49:48Z",
+  "officialJobTotal": 648,
+  "officialCityTotal": 69,
+  "officialCountryTotal": 31,
+  "captured": 648,
+  "byRegion": {
+    "国内": 443,
+    "海外": 205
+  },
+  "byTrack": {
+    "国内社招": 386,
+    "国内实习": 14,
+    "国内校招": 43,
+    "海外": 193,
+    "海外实习": 4,
+    "海外校招": 8
+  },
+  "byFamilyDomestic": [
+    [
+      "Business development",
+      98
+    ],
+    [
+      "Software development",
+      46
+    ],
+    [
+      "Product management",
+      40
+    ],
+    [
+      "AI & BI",
+      37
+    ],
+    [
+      "Marketing",
+      37
+    ],
+    [
+      "Service operations",
+      34
+    ],
+    [
+      "Customer support",
+      32
+    ],
+    [
+      "Projects/processes/data",
+      23
+    ],
+    [
+      "Operational support",
+      20
+    ],
+    [
+      "Corporate affairs",
+      15
+    ],
+    [
+      "VEST",
+      9
+    ],
+    [
+      "Operations & maintenance",
+      7
+    ],
+    [
+      "HR",
+      6
+    ],
+    [
+      "System security",
+      6
+    ],
+    [
+      "Finance",
+      6
+    ],
+    [
+      "UX design",
+      5
+    ],
+    [
+      "Legal",
+      4
+    ],
+    [
+      "Admin",
+      4
+    ],
+    [
+      "Internet finance",
+      4
+    ],
+    [
+      "Content management",
+      4
+    ],
+    [
+      "Test Engineer",
+      3
+    ],
+    [
+      "Project management (tech)",
+      1
+    ],
+    [
+      "Vacations",
+      1
+    ],
+    [
+      "Eagle Program",
+      1
+    ]
+  ],
+  "byFamilyOverseas": [
+    [
+      "Business development",
+      125
+    ],
+    [
+      "Marketing",
+      21
+    ],
+    [
+      "Customer support",
+      21
+    ],
+    [
+      "Other",
+      18
+    ],
+    [
+      "Internet finance",
+      4
+    ],
+    [
+      "HR",
+      3
+    ],
+    [
+      "Product management",
+      2
+    ],
+    [
+      "Service operations",
+      2
+    ],
+    [
+      "Corporate affairs",
+      2
+    ],
+    [
+      "System security",
+      2
+    ],
+    [
+      "Legal",
+      1
+    ],
+    [
+      "Finance",
+      1
+    ],
+    [
+      "Admin",
+      1
+    ],
+    [
+      "Operational support",
+      1
+    ],
+    [
+      "UX design",
+      1
+    ]
+  ],
+  "byCountryOverseas": [
+    [
+      "Japan",
+      27
+    ],
+    [
+      "United Kingdom",
+      23
+    ],
+    [
+      "Singapore",
+      19
+    ],
+    [
+      "Thailand",
+      14
+    ],
+    [
+      "South Korea",
+      13
+    ],
+    [
+      "Philippines",
+      10
+    ],
+    [
+      "United States",
+      9
+    ],
+    [
+      "Hong Kong, China",
+      9
+    ],
+    [
+      "Malaysia",
+      8
+    ],
+    [
+      "Indonesia",
+      6
+    ],
+    [
+      "France",
+      6
+    ],
+    [
+      "Italy",
+      6
+    ],
+    [
+      "Taiwan, China",
+      5
+    ],
+    [
+      "Spain",
+      5
+    ],
+    [
+      "Vietnam",
+      5
+    ],
+    [
+      "Germany",
+      5
+    ],
+    [
+      "Canada",
+      4
+    ],
+    [
+      "Netherlands",
+      4
+    ],
+    [
+      "New Zealand",
+      4
+    ],
+    [
+      "Australia",
+      3
+    ],
+    [
+      "未标注地点",
+      3
+    ],
+    [
+      "United Arab Emirates",
+      3
+    ],
+    [
+      "Türkiye",
+      3
+    ],
+    [
+      "Russia",
+      3
+    ],
+    [
+      "South Africa",
+      2
+    ],
+    [
+      "Mexico",
+      2
+    ],
+    [
+      "Greece",
+      1
+    ],
+    [
+      "Egypt",
+      1
+    ],
+    [
+      "Jordan",
+      1
+    ],
+    [
+      "Hungary",
+      1
+    ]
+  ],
+  "byPublishMonth": {
+    "2025-12": {
+      "国内": 4,
+      "海外": 0
+    },
+    "2026-01": {
+      "国内": 1,
+      "海外": 0
+    },
+    "2026-02": {
+      "国内": 6,
+      "海外": 0
+    },
+    "2026-03": {
+      "国内": 10,
+      "海外": 0
+    },
+    "2026-04": {
+      "国内": 7,
+      "海外": 0
+    },
+    "2026-05": {
+      "国内": 8,
+      "海外": 0
+    },
+    "2026-06": {
+      "国内": 17,
+      "海外": 20
+    },
+    "2026-07": {
+      "国内": 26,
+      "海外": 17
+    },
+    "2026-08": {
+      "国内": 63,
+      "海外": 21
+    },
+    "2026-09": {
+      "国内": 68,
+      "海外": 20
+    },
+    "2026-10": {
+      "国内": 70,
+      "海外": 40
+    },
+    "2026-11": {
+      "国内": 88,
+      "海外": 53
+    },
+    "2026-12": {
+      "国内": 75,
+      "海外": 34
+    }
+  },
+  "note": "Counts are jobs still open on the snapshot date, grouped by the month they were published. They are not monthly new postings and not hires."
+}

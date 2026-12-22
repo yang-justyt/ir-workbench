@@ -11,3 +11,4 @@
 | `workbook-lock.json` | 当前锁定哪几份 Excel | 换表时由 Agent 改；不要手改 |
 | `canonical/` | 从底稿生成的指标快照和洞察 | **不要手改** |
 | `intel/` | 竞对情报库 | 对 Agent 按公司 / 主题查；不要手改 JSONL |
+| `recruiting/` | 每月 21 日仍开放的携程岗位快照 | 对 Agent 说「更新携程在招岗位底稿」；不要手改 CSV |
