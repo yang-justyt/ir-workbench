@@ -1,123 +1,99 @@
 ---
 title: Travel industry dashboard insights
 lang: en
-basedOnTravelJsonUpdatedAt: 2026-08-22
+basedOnTravelJsonUpdatedAt: 2026-12-12
 confirmedAt:
-  weekly: 2026-08-31
-  monthly: 2026-08-31
-  quarterly: 2026-08-31
+  weekly: 2026-12-22
+  monthly: 2026-12-22
+  quarterly: 2026-12-22
 stale: none
 source: data/canonical/travel-insights.json
 ---
 
 # Travel industry dashboard insights
 
-> Data as of **2026-08-22**; projected from `travel-insights.json` for reuse in briefs and docs.
+> Data as of **2026-12-12**; projected from `travel-insights.json` for reuse in briefs and docs.
 
 ## Weekly
 
 ### Highlight
 
-#### Hotel RevPAR turns positive after ten weeks
+#### Hotel RevPAR stays positive as the pace slows
 
-Hotel RevPAR rose **3.1% YoY** during Aug 16–22, improving 7.2 percentage points from -4.1% in the prior week. Occupancy and ADR also turned positive at **+2.1%** and **+1.0%**, respectively, marking RevPAR's first positive reading after ten consecutive negative weeks. Umetrip's summer travel review noted that demand was concentrated in early and mid-August and that the travel peak shifted later; the next test is whether the improvement lasts through the end of the summer season.
+Hotel RevPAR was **+2.2%** YoY in the week of Nov 29–Dec 5, with ADR **+3.0%** and occupancy **-0.8%**; the prior week, Nov 22–28, read +4.9%, +2.9% and +1.9%. Rate is still positive, occupancy has turned negative, and RevPAR growth slowed 2.7 percentage points from the week before. The Dec 6–12 hotel week is not in yet; the next week shows whether the gain holds.
 
-*Refs: weekly.hotelRevPAR@5/31-6/06; weekly.hotelRevPAR@6/07-6/13; weekly.hotelRevPAR@8/9-8/15; weekly.hotelRevPAR@8/16-8/22; weekly.hotelOccupancy@8/16-8/22; weekly.hotelADR@8/16-8/22*
-
-#### Air passenger volume stays positive for a sixth week
-
-Domestic air passenger volume grew **6.0% YoY** during Aug 16–22, accelerating by 2 percentage points from +4.0% in the prior week. Passenger flight volume increased **4.0%**, while passenger traffic remained positive for a sixth consecutive week. With the summer season nearing its end, the key question is whether traffic can maintain positive growth.
-
-*Refs: weekly.aviationPax@7/12-7/18; weekly.aviationPax@8/9-8/15; weekly.aviationPax@8/16-8/22; weekly.aviationFlight@8/16-8/22*
+*Refs: weekly.hotelRevPAR@11/29-12/5; weekly.hotelADR@11/29-12/5; weekly.hotelOccupancy@11/29-12/5; weekly.hotelRevPAR@11/22-11/28; weekly.hotelADR@11/22-11/28; weekly.hotelOccupancy@11/22-11/28*
 
 ### Risk
 
-#### Volume growth still fails to lift fares
+#### Domestic aviation: three weeks of lower volume, firm fares
 
-Airfares remained down **5.0% YoY** during Aug 16–22, narrowing from -6.0% in the prior week but still diverging from **6.0%** passenger growth and 4.0% flight growth. Stronger peak-season traffic has yet to translate fully into fares, leaving yield recovery behind volume growth. Fare pressure may persist if traffic softens in the September shoulder season.
+In the week of Dec 6–12, domestic air passengers were **-6.0%** YoY, flights **-7.0%** and fares **+13.0%**. Nov 29–Dec 5 was -7.0%, -8.0% and +13.0%; Nov 22–28 was -5.0%, -6.0% and +15.0%. Passenger volume has sat between -5% and -7% for three weeks while fares stayed up by double digits. The next week shows whether the volume decline narrows.
 
-*Refs: weekly.aviationTicket@8/2-8/8; weekly.aviationTicket@8/9-8/15; weekly.aviationTicket@8/16-8/22; weekly.aviationPax@8/16-8/22; weekly.aviationFlight@8/16-8/22*
+*Refs: weekly.aviationPax@12/6-12/12; weekly.aviationFlight@12/6-12/12; weekly.aviationTicket@12/6-12/12; weekly.aviationPax@11/29-12/5; weekly.aviationFlight@11/29-12/5; weekly.aviationTicket@11/29-12/5; weekly.aviationPax@11/22-11/28; weekly.aviationTicket@11/22-11/28*
 
 ### Outlook
 
-#### Can the recovery continue after summer?
+#### Whether hotels catch up once the missing week arrives
 
-Hotel volume and pricing improved alongside air traffic this week, an uncommon broad-based recovery late in the summer season. The next indicators to watch are whether hotel RevPAR remains positive, air passenger traffic sustains growth, and the airfare decline continues to narrow. If volume falls after schools reopen while fares remain negative, this week's improvement may prove to be a seasonal peak.
+The latest hotel reading stops at Nov 29–Dec 5, with RevPAR still positive and occupancy already negative; aviation already includes Dec 6–12, and passenger volume has been negative for three weeks. The next check is whether hotel RevPAR holds after Dec 6–12 is filled in, and whether air passengers can come back from around -6.0%.
 
-*Refs: weekly.hotelRevPAR@8/16-8/22; weekly.aviationPax@8/16-8/22; weekly.aviationTicket@8/16-8/22*
+*Refs: weekly.hotelRevPAR@11/29-12/5; weekly.hotelOccupancy@11/29-12/5; weekly.aviationPax@12/6-12/12; weekly.aviationPax@11/29-12/5; weekly.aviationPax@11/22-11/28*
 
 ## Monthly
 
 ### Highlight
 
-#### Domestic aviation turns positive in July, an 11pp swing
+#### November hotel RevPAR accelerates to +4.7%
 
-July domestic air passenger volume was **+4.1%** YoY on the CAAC measure and **+5.3%** for the Big 3, against -7.1% and -7.8% in June, swings of 11.1pp and 13.2pp in a single month. Summer traffic was released in a concentrated burst, and Umetrip counted domestic route passengers up more than 4% YoY between 1 July and 25 August, pointing the same way as the monthly series. Whether August holds this reversal is the next checkpoint.
+November hotel RevPAR was **+4.7%** YoY, with occupancy **+1.5%** and ADR **+3.2%**; October was +1.2%, +0.7% and +0.7%. Volume and rate both sped up, and rate did more of the work. December is not in yet; the question is whether the faster pace survives a full month.
 
-*Refs: monthly.domAviationCAAC@7月; monthly.domAviationBig3@7月; monthly.domAviationCAAC@6月; monthly.domAviationBig3@6月*
+*Refs: monthly.hotelRevPAR@11月; monthly.hotelOccupancy@11月; monthly.hotelADR@11月; monthly.hotelRevPAR@10月; monthly.hotelOccupancy@10月; monthly.hotelADR@10月*
 
-#### International capacity gap narrows to -11.9%
+#### October international capacity gap narrows to -7.4%
 
-July international flight capacity was **-11.9%** versus 2019, narrowing 4.4pp from -16.3% in June; international passenger volume was **+2.5%** on the CAAC measure and **+6.0%** for the Big 3, against -2.0% and -0.2% in June, both turning positive. Outbound and inbound demand recovered over the summer, with Umetrip counting cross-border passengers up about 3% YoY. Watch whether the winter-spring schedule change sustains the added flights.
+October international capacity was **-7.4%** versus 2019, 4.6 percentage points narrower than September's -12.0%. International passengers were **+3.1%** on the CAAC measure and **+4.4%** for the Big 3, versus +5.0% and +7.3% in September. The gap narrowed while passenger growth slowed. November outbound figures are not out.
 
-*Refs: monthly.intlCapacity@7月; monthly.intlCapacity@6月; monthly.intlAviationCAAC@7月; monthly.intlAviationCAAC@6月; monthly.intlAviationBig3@7月; monthly.intlAviationBig3@6月*
+*Refs: monthly.intlCapacity@10月; monthly.intlCapacity@9月; monthly.intlAviationCAAC@10月; monthly.intlAviationBig3@10月; monthly.intlAviationCAAC@9月; monthly.intlAviationBig3@9月*
 
 ### Risk
 
-#### July hotels weak on both volume and rate, RevPAR -4.0%
+#### Domestic aviation turns negative in October
 
-July hotel RevPAR was **-4.0%** YoY, with occupancy at **-3.0%** and ADR at **-1.0%**; the same three read -0.4%, -2.5% and +2.2% in June, with ADR flipping negative the main change. Domestic aviation turned positive in the same month, so summer traffic did not convert into lodging revenue. Whether the decline narrows in the closing weeks of the peak season is the key question.
+October domestic passengers were **-3.7%** YoY on the CAAC measure and **-2.9%** for the Big 3, after +2.3% and +3.7% in September. It is the first full negative month after the summer rebound. November aviation is not published, so whether the decline is one month or a run has to wait for the next complete month.
 
-*Refs: monthly.hotelRevPAR@7月; monthly.hotelOccupancy@7月; monthly.hotelADR@7月; monthly.hotelRevPAR@6月; monthly.hotelADR@6月*
-
-#### Railway turns negative in July at -2.6%
-
-July railway passenger volume was **-2.6%** YoY, ending five consecutive months of growth from February to June (+0.4% in June, +1.9% in May). Domestic aviation turned positive at +4.1% in the same month, the first clear divergence between the two modes this year. Watch whether August shows this was a one-month disturbance.
-
-*Refs: monthly.railway@7月; monthly.railway@6月; monthly.railway@5月; monthly.domAviationCAAC@7月*
+*Refs: monthly.domAviationCAAC@10月; monthly.domAviationBig3@10月; monthly.domAviationCAAC@9月; monthly.domAviationBig3@9月*
 
 ### Outlook
 
-#### Can August hold July's reversal
+#### Whether November aviation follows hotels
 
-The questions are whether the positive growth in domestic aviation is a one-month summer effect or the start of a trend, whether hotel RevPAR narrows its decline, and whether railway posts a second negative month. August closes the summer season, and last year's base combined with this year's later peak will make the reading harder to interpret than July's.
+November hotel RevPAR is already +4.7%, while aviation and railway for that month are still empty. Domestic aviation had already turned negative in October. The next complete month shows whether aviation follows the hotel recovery or extends October's decline.
 
-*Refs: monthly.domAviationCAAC@7月; monthly.hotelRevPAR@7月; monthly.railway@7月*
+*Refs: monthly.hotelRevPAR@11月; monthly.domAviationCAAC@10月; monthly.domAviationBig3@10月*
 
 ## Quarterly
 
 ### Highlight
 
-#### Q2 hotel RevPAR still positive at +2.0%
+#### Q3 domestic aviation turns positive
 
-Q2 hotel RevPAR was **+2.0%** YoY, with ADR at **+2.9%** and occupancy at **-0.8%**, slowing from +4.8% in Q1 but not turning negative. All of the growth came from rate while volume was already contracting. If ADR softens in Q3, the risk of RevPAR turning negative is material.
+Q3 domestic passengers were **+3.8%** YoY on the CAAC measure and **+4.7%** for the Big 3, versus -5.2% and -6.0% in Q2, swings of 9.0 and 10.7 percentage points. After the second-quarter decline, the quarter is positive again. Q4 is not in; whether the rebound lasts has to wait for the next quarter.
 
-*Refs: quarterly.q2.hotelRevPAR; quarterly.q2.hotelADR; quarterly.q2.hotelOccupancy; quarterly.q1.hotelRevPAR*
-
-#### Railway steady across both quarters, Q2 +4.6%
-
-Q2 railway passenger volume was **+4.6%** YoY after **+5.7%** in Q1, the only indicator holding above 4% in both quarters of the first half. Aviation swung sharply across those two quarters while railway held the floor for domestic travel. Whether Q3 sustains it depends on trunk-route traffic after the summer season.
-
-*Refs: quarterly.q2.railway; quarterly.q1.railway; quarterly.q2.domAviationCAAC*
+*Refs: quarterly.q3.domAviationCAAC; quarterly.q3.domAviationBig3; quarterly.q2.domAviationCAAC; quarterly.q2.domAviationBig3*
 
 ### Risk
 
-#### Q2 domestic aviation turns negative, a swing above 10pp
+#### Q3 hotel RevPAR turns negative at -1.6%
 
-Q2 domestic air passenger volume was **-5.2%** YoY on the CAAC measure and **-6.0%** for the Big 3, against +5.5% and +5.5% in Q1, swings of 10.7pp and 11.5pp. The traditional second-quarter lull combined with airlines cutting capacity. Whether Q3 returns to growth is the dividing line for the full-year domestic aviation reading.
+Q3 hotel RevPAR was **-1.6%** YoY, with occupancy **-1.5%** and ADR **-0.2%**; Q2 was +2.0%, -0.8% and +2.9%. Rate flipped from positive to negative, and RevPAR fell 3.6 percentage points from Q2. If rate keeps easing in Q4, the decline deepens.
 
-*Refs: quarterly.q2.domAviationCAAC; quarterly.q2.domAviationBig3; quarterly.q1.domAviationCAAC; quarterly.q1.domAviationBig3*
-
-#### Q2 international capacity gap widens to -14.0%
-
-Q2 international flight capacity was **-14.0%** versus 2019 against -9.6% in Q1, the gap widening 4.4pp; international passenger growth slowed from +10.3% in Q1 to **+2.7%**, and from +12.8% to +1.2% for the Big 3. Capacity restoration did not keep pace with the first quarter's momentum. The pace of added flights in Q3 will decide whether the gap keeps widening.
-
-*Refs: quarterly.q2.intlCapacity; quarterly.q1.intlCapacity; quarterly.q2.intlAviationCAAC; quarterly.q1.intlAviationCAAC; quarterly.q2.intlAviationBig3; quarterly.q1.intlAviationBig3*
+*Refs: quarterly.q3.hotelRevPAR; quarterly.q3.hotelOccupancy; quarterly.q3.hotelADR; quarterly.q2.hotelRevPAR; quarterly.q2.hotelOccupancy; quarterly.q2.hotelADR*
 
 ### Outlook
 
-#### Can domestic aviation return to growth in Q3
+#### Whether Q4 keeps the aviation rebound
 
-The third quarter covers the entire summer season, the most concentrated stretch of domestic travel demand in the year. The questions are whether domestic aviation can shake off the second quarter's contraction, whether hotel RevPAR can stay positive with occupancy falling, and whether the international capacity gap keeps widening. Whether peak-season strength offsets the second-quarter drag is the main variable for the full-year reading.
+In Q3 domestic aviation turned positive while hotel RevPAR turned negative. Q4 is not in yet. The next quarter shows whether the aviation gain holds and whether the hotel rate decline continues.
 
-*Refs: quarterly.q2.domAviationCAAC; quarterly.q2.hotelRevPAR; quarterly.q2.intlCapacity*
+*Refs: quarterly.q3.domAviationCAAC; quarterly.q3.hotelRevPAR; quarterly.q3.hotelADR*

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "basedOnTravelJsonUpdatedAt": "2026-08-22",
+    "basedOnTravelJsonUpdatedAt": "2026-12-12",
     "confirmedAt": {
-      "weekly": "2026-08-31",
-      "monthly": "2026-08-31",
-      "quarterly": "2026-08-31"
+      "weekly": "2026-12-22",
+      "monthly": "2026-12-22",
+      "quarterly": "2026-12-22"
     },
     "stale": {
       "weekly": false,
@@ -16,96 +16,84 @@
     "zh": [
       {
         "tag": "highlight",
-        "title": "酒店 RevPAR 十周后转正",
-        "body": "8/16-8/22 酒店 RevPAR 同比 <span class=\"num-highlight\">+3.1%</span>，较前一周 -4.1% 回升 7.2 个百分点，入住率 <span class=\"num-highlight\">+2.1%</span>、ADR <span class=\"num-highlight\">+1.0%</span> 同时转正；这是 RevPAR 连续十周为负后首次回正。航旅纵横暑运总结称今年需求集中在 8 月中上旬释放、出行高峰后移，与本周住宿量价修复方向一致。后续看转正能否延续到暑运收官。",
+        "title": "酒店 RevPAR 仍为正，增速放缓",
+        "body": "11/29–12/5 酒店 RevPAR 同比 <span class=\"num-highlight\">+2.2%</span>，ADR <span class=\"num-highlight\">+3.0%</span>，入住率 <span class=\"num-highlight\">-0.8%</span>；前一周 11/22–11/28 为 +4.9%、+2.9% 和 +1.9%。房价仍为正，入住率已经转负，RevPAR 增速较前一周放缓 2.7 个百分点。12/6–12/12 的酒店周度还没进来，下一周看正增长能否留下。",
         "refs": [
-          "weekly.hotelRevPAR@5/31-6/06",
-          "weekly.hotelRevPAR@6/07-6/13",
-          "weekly.hotelRevPAR@8/9-8/15",
-          "weekly.hotelRevPAR@8/16-8/22",
-          "weekly.hotelOccupancy@8/16-8/22",
-          "weekly.hotelADR@8/16-8/22"
-        ]
-      },
-      {
-        "tag": "highlight",
-        "title": "航空客运量连续六周转正",
-        "body": "8/16-8/22 国内航空客运量同比 <span class=\"num-highlight\">+6.0%</span>，较前一周 +4.0% 加快 2 个百分点；客运航班量同比 <span class=\"num-highlight\">+4.0%</span>，客运量为连续第六周正增长。需求增速高于航班增速，暑运尾段客座率仍有支撑。下一周进入收官段，客流能否守住正增长更关键。",
-        "refs": [
-          "weekly.aviationPax@7/12-7/18",
-          "weekly.aviationPax@8/9-8/15",
-          "weekly.aviationPax@8/16-8/22",
-          "weekly.aviationFlight@8/16-8/22"
+          "weekly.hotelRevPAR@11/29-12/5",
+          "weekly.hotelADR@11/29-12/5",
+          "weekly.hotelOccupancy@11/29-12/5",
+          "weekly.hotelRevPAR@11/22-11/28",
+          "weekly.hotelADR@11/22-11/28",
+          "weekly.hotelOccupancy@11/22-11/28"
         ]
       },
       {
         "tag": "risk",
-        "title": "量增价弱仍未打破",
-        "body": "8/16-8/22 机票票价同比仍为 <span class=\"num-highlight\">-5.0%</span>，虽较前一周 -6.0% 收窄，但与客运量 <span class=\"num-highlight\">+6.0%</span>、客运航班量 +4.0% 的增长仍明显背离。旺季尾段客流增长仍未充分传导到票价，收益修复继续慢于运量。9 月淡季若客流回落，票价能否继续收窄存在压力。",
+        "title": "国内航空三周量跌，票价仍高",
+        "body": "12/6–12/12 国内航空客运量同比 <span class=\"num-highlight\">-6.0%</span>，客运航班量 <span class=\"num-highlight\">-7.0%</span>，机票票价 <span class=\"num-highlight\">+13.0%</span>。11/29–12/5 为 -7.0%、-8.0% 和 +13.0%，11/22–11/28 为 -5.0%、-6.0% 和 +15.0%。近三周客运量都在 -5% 到 -7%，票价保持两位数上涨。下一周看客运量跌幅能否收窄。",
         "refs": [
-          "weekly.aviationTicket@8/2-8/8",
-          "weekly.aviationTicket@8/9-8/15",
-          "weekly.aviationTicket@8/16-8/22",
-          "weekly.aviationPax@8/16-8/22",
-          "weekly.aviationFlight@8/16-8/22"
+          "weekly.aviationPax@12/6-12/12",
+          "weekly.aviationFlight@12/6-12/12",
+          "weekly.aviationTicket@12/6-12/12",
+          "weekly.aviationPax@11/29-12/5",
+          "weekly.aviationFlight@11/29-12/5",
+          "weekly.aviationTicket@11/29-12/5",
+          "weekly.aviationPax@11/22-11/28",
+          "weekly.aviationTicket@11/22-11/28"
         ]
       },
       {
         "tag": "outlook",
-        "title": "暑运收官后修复能否延续",
-        "body": "本周酒店量价与航空客流同步改善，是暑运尾段少见的同向修复。后续重点看酒店 RevPAR 能否连续为正、航空客运量能否守住增长，以及票价降幅是否继续收窄；若开学后量先回落而价仍未回正，本周改善更可能是旺季尾声的阶段性高点。",
+        "title": "酒店补数后能否跟上航空的量跌",
+        "body": "酒店最新读数停在 11/29–12/5，RevPAR 仍为正、入住率已转负；航空已经看到 12/6–12/12，客运量连续三周为负。随后要看酒店补上这一周后 RevPAR 是否守住，以及航空客运量能否从 -6.0% 附近收回。",
         "refs": [
-          "weekly.hotelRevPAR@8/16-8/22",
-          "weekly.aviationPax@8/16-8/22",
-          "weekly.aviationTicket@8/16-8/22"
+          "weekly.hotelRevPAR@11/29-12/5",
+          "weekly.hotelOccupancy@11/29-12/5",
+          "weekly.aviationPax@12/6-12/12",
+          "weekly.aviationPax@11/29-12/5",
+          "weekly.aviationPax@11/22-11/28"
         ]
       }
     ],
     "en": [
       {
         "tag": "highlight",
-        "title": "Hotel RevPAR turns positive after ten weeks",
-        "body": "Hotel RevPAR rose <span class=\"num-highlight\">3.1% YoY</span> during Aug 16–22, improving 7.2 percentage points from -4.1% in the prior week. Occupancy and ADR also turned positive at <span class=\"num-highlight\">+2.1%</span> and <span class=\"num-highlight\">+1.0%</span>, respectively, marking RevPAR's first positive reading after ten consecutive negative weeks. Umetrip's summer travel review noted that demand was concentrated in early and mid-August and that the travel peak shifted later; the next test is whether the improvement lasts through the end of the summer season.",
+        "title": "Hotel RevPAR stays positive as the pace slows",
+        "body": "Hotel RevPAR was <span class=\"num-highlight\">+2.2%</span> YoY in the week of Nov 29–Dec 5, with ADR <span class=\"num-highlight\">+3.0%</span> and occupancy <span class=\"num-highlight\">-0.8%</span>; the prior week, Nov 22–28, read +4.9%, +2.9% and +1.9%. Rate is still positive, occupancy has turned negative, and RevPAR growth slowed 2.7 percentage points from the week before. The Dec 6–12 hotel week is not in yet; the next week shows whether the gain holds.",
         "refs": [
-          "weekly.hotelRevPAR@5/31-6/06",
-          "weekly.hotelRevPAR@6/07-6/13",
-          "weekly.hotelRevPAR@8/9-8/15",
-          "weekly.hotelRevPAR@8/16-8/22",
-          "weekly.hotelOccupancy@8/16-8/22",
-          "weekly.hotelADR@8/16-8/22"
-        ]
-      },
-      {
-        "tag": "highlight",
-        "title": "Air passenger volume stays positive for a sixth week",
-        "body": "Domestic air passenger volume grew <span class=\"num-highlight\">6.0% YoY</span> during Aug 16–22, accelerating by 2 percentage points from +4.0% in the prior week. Passenger flight volume increased <span class=\"num-highlight\">4.0%</span>, while passenger traffic remained positive for a sixth consecutive week. With the summer season nearing its end, the key question is whether traffic can maintain positive growth.",
-        "refs": [
-          "weekly.aviationPax@7/12-7/18",
-          "weekly.aviationPax@8/9-8/15",
-          "weekly.aviationPax@8/16-8/22",
-          "weekly.aviationFlight@8/16-8/22"
+          "weekly.hotelRevPAR@11/29-12/5",
+          "weekly.hotelADR@11/29-12/5",
+          "weekly.hotelOccupancy@11/29-12/5",
+          "weekly.hotelRevPAR@11/22-11/28",
+          "weekly.hotelADR@11/22-11/28",
+          "weekly.hotelOccupancy@11/22-11/28"
         ]
       },
       {
         "tag": "risk",
-        "title": "Volume growth still fails to lift fares",
-        "body": "Airfares remained down <span class=\"num-highlight\">5.0% YoY</span> during Aug 16–22, narrowing from -6.0% in the prior week but still diverging from <span class=\"num-highlight\">6.0%</span> passenger growth and 4.0% flight growth. Stronger peak-season traffic has yet to translate fully into fares, leaving yield recovery behind volume growth. Fare pressure may persist if traffic softens in the September shoulder season.",
+        "title": "Domestic aviation: three weeks of lower volume, firm fares",
+        "body": "In the week of Dec 6–12, domestic air passengers were <span class=\"num-highlight\">-6.0%</span> YoY, flights <span class=\"num-highlight\">-7.0%</span> and fares <span class=\"num-highlight\">+13.0%</span>. Nov 29–Dec 5 was -7.0%, -8.0% and +13.0%; Nov 22–28 was -5.0%, -6.0% and +15.0%. Passenger volume has sat between -5% and -7% for three weeks while fares stayed up by double digits. The next week shows whether the volume decline narrows.",
         "refs": [
-          "weekly.aviationTicket@8/2-8/8",
-          "weekly.aviationTicket@8/9-8/15",
-          "weekly.aviationTicket@8/16-8/22",
-          "weekly.aviationPax@8/16-8/22",
-          "weekly.aviationFlight@8/16-8/22"
+          "weekly.aviationPax@12/6-12/12",
+          "weekly.aviationFlight@12/6-12/12",
+          "weekly.aviationTicket@12/6-12/12",
+          "weekly.aviationPax@11/29-12/5",
+          "weekly.aviationFlight@11/29-12/5",
+          "weekly.aviationTicket@11/29-12/5",
+          "weekly.aviationPax@11/22-11/28",
+          "weekly.aviationTicket@11/22-11/28"
         ]
       },
       {
         "tag": "outlook",
-        "title": "Can the recovery continue after summer?",
-        "body": "Hotel volume and pricing improved alongside air traffic this week, an uncommon broad-based recovery late in the summer season. The next indicators to watch are whether hotel RevPAR remains positive, air passenger traffic sustains growth, and the airfare decline continues to narrow. If volume falls after schools reopen while fares remain negative, this week's improvement may prove to be a seasonal peak.",
+        "title": "Whether hotels catch up once the missing week arrives",
+        "body": "The latest hotel reading stops at Nov 29–Dec 5, with RevPAR still positive and occupancy already negative; aviation already includes Dec 6–12, and passenger volume has been negative for three weeks. The next check is whether hotel RevPAR holds after Dec 6–12 is filled in, and whether air passengers can come back from around -6.0%.",
         "refs": [
-          "weekly.hotelRevPAR@8/16-8/22",
-          "weekly.aviationPax@8/16-8/22",
-          "weekly.aviationTicket@8/16-8/22"
+          "weekly.hotelRevPAR@11/29-12/5",
+          "weekly.hotelOccupancy@11/29-12/5",
+          "weekly.aviationPax@12/6-12/12",
+          "weekly.aviationPax@11/29-12/5",
+          "weekly.aviationPax@11/22-11/28"
         ]
       }
     ]
@@ -114,118 +102,98 @@
     "zh": [
       {
         "tag": "highlight",
-        "title": "7 月国内航空转正，摆动逾 11 个百分点",
-        "body": "7 月国内航空客运量同比民航局口径 <span class=\"num-highlight\">+4.1%</span>、三大航 <span class=\"num-highlight\">+5.3%</span>，6 月分别为 -7.1% 和 -7.8%，一个月内摆动 11.1 与 13.2 个百分点。暑运客流集中释放，航旅纵横统计 7/1–8/25 国内航线旅客量同比增长超 4%，方向与月度口径一致。8 月月度能否接住这个转正是下一个观察点。",
+        "title": "11 月酒店 RevPAR 加快至 +4.7%",
+        "body": "11 月酒店 RevPAR 同比 <span class=\"num-highlight\">+4.7%</span>，入住率 <span class=\"num-highlight\">+1.5%</span>、ADR <span class=\"num-highlight\">+3.2%</span>；10 月为 +1.2%、+0.7% 和 +0.7%。量价一起加快，房价贡献更大。12 月月度还没进来，要看这个加快能否留在完整月里。",
         "refs": [
-          "monthly.domAviationCAAC@7月",
-          "monthly.domAviationBig3@7月",
-          "monthly.domAviationCAAC@6月",
-          "monthly.domAviationBig3@6月"
+          "monthly.hotelRevPAR@11月",
+          "monthly.hotelOccupancy@11月",
+          "monthly.hotelADR@11月",
+          "monthly.hotelRevPAR@10月",
+          "monthly.hotelOccupancy@10月",
+          "monthly.hotelADR@10月"
         ]
       },
       {
         "tag": "highlight",
-        "title": "国际运力缺口收窄至 -11.9%",
-        "body": "7 月国际航班运力（对比 2019 年）<span class=\"num-highlight\">-11.9%</span>，较 6 月 -16.3% 收窄 4.4 个百分点；国际客运量民航局口径 <span class=\"num-highlight\">+2.5%</span>、三大航 <span class=\"num-highlight\">+6.0%</span>，6 月分别为 -2.0% 和 -0.2%，双双由负转正。暑期出入境需求回暖，航旅纵横统计暑运出入境旅客量同比增长约 3%。后续看冬春航季换季能否延续加班节奏。",
+        "title": "10 月国际运力缺口收窄至 -7.4%",
+        "body": "10 月国际航班运力对比 2019 年 <span class=\"num-highlight\">-7.4%</span>，较 9 月的 -12.0% 收窄 4.6 个百分点；国际客运量民航局口径 <span class=\"num-highlight\">+3.1%</span>、三大航 <span class=\"num-highlight\">+4.4%</span>，9 月为 +5.0% 和 +7.3%。缺口收窄，客流增速放慢。11 月出境月度还没公布。",
         "refs": [
-          "monthly.intlCapacity@7月",
-          "monthly.intlCapacity@6月",
-          "monthly.intlAviationCAAC@7月",
-          "monthly.intlAviationCAAC@6月",
-          "monthly.intlAviationBig3@7月",
-          "monthly.intlAviationBig3@6月"
+          "monthly.intlCapacity@10月",
+          "monthly.intlCapacity@9月",
+          "monthly.intlAviationCAAC@10月",
+          "monthly.intlAviationBig3@10月",
+          "monthly.intlAviationCAAC@9月",
+          "monthly.intlAviationBig3@9月"
         ]
       },
       {
         "tag": "risk",
-        "title": "7 月酒店量价齐跌，RevPAR -4.0%",
-        "body": "7 月酒店 RevPAR 同比 <span class=\"num-highlight\">-4.0%</span>，入住率 <span class=\"num-highlight\">-3.0%</span>、ADR <span class=\"num-highlight\">-1.0%</span>；6 月这三项是 -0.4%、-2.5%、+2.2%，ADR 由正转负是主要变化。国内航空在同一个月转正，暑运客流没有变成住宿收益。8 月旺季尾段能否收窄是关键。",
+        "title": "10 月国内航空转负",
+        "body": "10 月国内航空客运量民航局口径 <span class=\"num-highlight\">-3.7%</span>、三大航 <span class=\"num-highlight\">-2.9%</span>，9 月为 +2.3% 和 +3.7%。暑期转正之后，这是第一个完整的负增长月。11 月航空月度还没公布，转负是单月还是连续，要等下一期完整月。",
         "refs": [
-          "monthly.hotelRevPAR@7月",
-          "monthly.hotelOccupancy@7月",
-          "monthly.hotelADR@7月",
-          "monthly.hotelRevPAR@6月",
-          "monthly.hotelADR@6月"
-        ]
-      },
-      {
-        "tag": "risk",
-        "title": "铁路 7 月转负 -2.6%",
-        "body": "7 月铁路客运量同比 <span class=\"num-highlight\">-2.6%</span>，结束 2–6 月连续五个月正增长（6 月 +0.4%、5 月 +1.9%）。同月国内航空转正 +4.1%，两种运输方式今年首次明显反向。后续看 8 月是不是单月扰动。",
-        "refs": [
-          "monthly.railway@7月",
-          "monthly.railway@6月",
-          "monthly.railway@5月",
-          "monthly.domAviationCAAC@7月"
+          "monthly.domAviationCAAC@10月",
+          "monthly.domAviationBig3@10月",
+          "monthly.domAviationCAAC@9月",
+          "monthly.domAviationBig3@9月"
         ]
       },
       {
         "tag": "outlook",
-        "title": "8 月月度能否接住 7 月的转正",
-        "body": "关键看国内航空的正增长是暑运单月效应还是趋势起点、酒店 RevPAR 降幅能否收窄、铁路会不会连续两个月为负。8 月是暑运收官月，去年同期基数与今年高峰后移叠加，读数会比 7 月更难解释。",
+        "title": "11 月航空月度是否跟上酒店",
+        "body": "11 月酒店 RevPAR 已到 +4.7%，同月航空和铁路月度仍空着；10 月国内航空已经转负。下一期完整月度要看航空是跟着酒店修复，还是把 10 月的转负延续下去。",
         "refs": [
-          "monthly.domAviationCAAC@7月",
-          "monthly.hotelRevPAR@7月",
-          "monthly.railway@7月"
+          "monthly.hotelRevPAR@11月",
+          "monthly.domAviationCAAC@10月",
+          "monthly.domAviationBig3@10月"
         ]
       }
     ],
     "en": [
       {
         "tag": "highlight",
-        "title": "Domestic aviation turns positive in July, an 11pp swing",
-        "body": "July domestic air passenger volume was <span class=\"num-highlight\">+4.1%</span> YoY on the CAAC measure and <span class=\"num-highlight\">+5.3%</span> for the Big 3, against -7.1% and -7.8% in June, swings of 11.1pp and 13.2pp in a single month. Summer traffic was released in a concentrated burst, and Umetrip counted domestic route passengers up more than 4% YoY between 1 July and 25 August, pointing the same way as the monthly series. Whether August holds this reversal is the next checkpoint.",
+        "title": "November hotel RevPAR accelerates to +4.7%",
+        "body": "November hotel RevPAR was <span class=\"num-highlight\">+4.7%</span> YoY, with occupancy <span class=\"num-highlight\">+1.5%</span> and ADR <span class=\"num-highlight\">+3.2%</span>; October was +1.2%, +0.7% and +0.7%. Volume and rate both sped up, and rate did more of the work. December is not in yet; the question is whether the faster pace survives a full month.",
         "refs": [
-          "monthly.domAviationCAAC@7月",
-          "monthly.domAviationBig3@7月",
-          "monthly.domAviationCAAC@6月",
-          "monthly.domAviationBig3@6月"
+          "monthly.hotelRevPAR@11月",
+          "monthly.hotelOccupancy@11月",
+          "monthly.hotelADR@11月",
+          "monthly.hotelRevPAR@10月",
+          "monthly.hotelOccupancy@10月",
+          "monthly.hotelADR@10月"
         ]
       },
       {
         "tag": "highlight",
-        "title": "International capacity gap narrows to -11.9%",
-        "body": "July international flight capacity was <span class=\"num-highlight\">-11.9%</span> versus 2019, narrowing 4.4pp from -16.3% in June; international passenger volume was <span class=\"num-highlight\">+2.5%</span> on the CAAC measure and <span class=\"num-highlight\">+6.0%</span> for the Big 3, against -2.0% and -0.2% in June, both turning positive. Outbound and inbound demand recovered over the summer, with Umetrip counting cross-border passengers up about 3% YoY. Watch whether the winter-spring schedule change sustains the added flights.",
+        "title": "October international capacity gap narrows to -7.4%",
+        "body": "October international capacity was <span class=\"num-highlight\">-7.4%</span> versus 2019, 4.6 percentage points narrower than September's -12.0%. International passengers were <span class=\"num-highlight\">+3.1%</span> on the CAAC measure and <span class=\"num-highlight\">+4.4%</span> for the Big 3, versus +5.0% and +7.3% in September. The gap narrowed while passenger growth slowed. November outbound figures are not out.",
         "refs": [
-          "monthly.intlCapacity@7月",
-          "monthly.intlCapacity@6月",
-          "monthly.intlAviationCAAC@7月",
-          "monthly.intlAviationCAAC@6月",
-          "monthly.intlAviationBig3@7月",
-          "monthly.intlAviationBig3@6月"
+          "monthly.intlCapacity@10月",
+          "monthly.intlCapacity@9月",
+          "monthly.intlAviationCAAC@10月",
+          "monthly.intlAviationBig3@10月",
+          "monthly.intlAviationCAAC@9月",
+          "monthly.intlAviationBig3@9月"
         ]
       },
       {
         "tag": "risk",
-        "title": "July hotels weak on both volume and rate, RevPAR -4.0%",
-        "body": "July hotel RevPAR was <span class=\"num-highlight\">-4.0%</span> YoY, with occupancy at <span class=\"num-highlight\">-3.0%</span> and ADR at <span class=\"num-highlight\">-1.0%</span>; the same three read -0.4%, -2.5% and +2.2% in June, with ADR flipping negative the main change. Domestic aviation turned positive in the same month, so summer traffic did not convert into lodging revenue. Whether the decline narrows in the closing weeks of the peak season is the key question.",
+        "title": "Domestic aviation turns negative in October",
+        "body": "October domestic passengers were <span class=\"num-highlight\">-3.7%</span> YoY on the CAAC measure and <span class=\"num-highlight\">-2.9%</span> for the Big 3, after +2.3% and +3.7% in September. It is the first full negative month after the summer rebound. November aviation is not published, so whether the decline is one month or a run has to wait for the next complete month.",
         "refs": [
-          "monthly.hotelRevPAR@7月",
-          "monthly.hotelOccupancy@7月",
-          "monthly.hotelADR@7月",
-          "monthly.hotelRevPAR@6月",
-          "monthly.hotelADR@6月"
-        ]
-      },
-      {
-        "tag": "risk",
-        "title": "Railway turns negative in July at -2.6%",
-        "body": "July railway passenger volume was <span class=\"num-highlight\">-2.6%</span> YoY, ending five consecutive months of growth from February to June (+0.4% in June, +1.9% in May). Domestic aviation turned positive at +4.1% in the same month, the first clear divergence between the two modes this year. Watch whether August shows this was a one-month disturbance.",
-        "refs": [
-          "monthly.railway@7月",
-          "monthly.railway@6月",
-          "monthly.railway@5月",
-          "monthly.domAviationCAAC@7月"
+          "monthly.domAviationCAAC@10月",
+          "monthly.domAviationBig3@10月",
+          "monthly.domAviationCAAC@9月",
+          "monthly.domAviationBig3@9月"
         ]
       },
       {
         "tag": "outlook",
-        "title": "Can August hold July's reversal",
-        "body": "The questions are whether the positive growth in domestic aviation is a one-month summer effect or the start of a trend, whether hotel RevPAR narrows its decline, and whether railway posts a second negative month. August closes the summer season, and last year's base combined with this year's later peak will make the reading harder to interpret than July's.",
+        "title": "Whether November aviation follows hotels",
+        "body": "November hotel RevPAR is already +4.7%, while aviation and railway for that month are still empty. Domestic aviation had already turned negative in October. The next complete month shows whether aviation follows the hotel recovery or extends October's decline.",
         "refs": [
-          "monthly.domAviationCAAC@7月",
-          "monthly.hotelRevPAR@7月",
-          "monthly.railway@7月"
+          "monthly.hotelRevPAR@11月",
+          "monthly.domAviationCAAC@10月",
+          "monthly.domAviationBig3@10月"
         ]
       }
     ]
@@ -234,114 +202,72 @@
     "zh": [
       {
         "tag": "highlight",
-        "title": "Q2 酒店 RevPAR 仍为正 +2.0%",
-        "body": "Q2 酒店 RevPAR 同比 <span class=\"num-highlight\">+2.0%</span>，ADR <span class=\"num-highlight\">+2.9%</span>、入住率 <span class=\"num-highlight\">-0.8%</span>，较 Q1 的 +4.8% 放缓但未转负。增长完全由房价贡献，量已经在收缩。Q3 若 ADR 跟着松动，RevPAR 转负的风险不小。",
+        "title": "Q3 国内航空由负转正",
+        "body": "Q3 国内航空客运量同比民航局口径 <span class=\"num-highlight\">+3.8%</span>、三大航 <span class=\"num-highlight\">+4.7%</span>，Q2 为 -5.2% 和 -6.0%，摆动 9.0 和 10.7 个百分点。二季度转负之后，这一季回到正增长。Q4 还没入库，回正能否跨季要等下一季。",
         "refs": [
-          "quarterly.q2.hotelRevPAR",
-          "quarterly.q2.hotelADR",
-          "quarterly.q2.hotelOccupancy",
-          "quarterly.q1.hotelRevPAR"
-        ]
-      },
-      {
-        "tag": "highlight",
-        "title": "铁路两季稳增，Q2 +4.6%",
-        "body": "Q2 铁路客运量同比 <span class=\"num-highlight\">+4.6%</span>，Q1 <span class=\"num-highlight\">+5.7%</span>，是上半年唯一两个季度都稳在 4% 以上的指标。航空在这两季大幅摆动，铁路撑住了国内出行的基本盘。Q3 能否延续要看暑运收官后的通道客流。",
-        "refs": [
-          "quarterly.q2.railway",
-          "quarterly.q1.railway",
-          "quarterly.q2.domAviationCAAC"
-        ]
-      },
-      {
-        "tag": "risk",
-        "title": "Q2 国内航空转负，摆动逾 10 个百分点",
-        "body": "Q2 国内航空客运量同比民航局口径 <span class=\"num-highlight\">-5.2%</span>、三大航 <span class=\"num-highlight\">-6.0%</span>，Q1 分别为 +5.5% 和 +5.5%，摆动 10.7 与 11.5 个百分点。二季度传统淡季叠加航司主动收运力。Q3 能否回正，是全年国内航空读数的分水岭。",
-        "refs": [
+          "quarterly.q3.domAviationCAAC",
+          "quarterly.q3.domAviationBig3",
           "quarterly.q2.domAviationCAAC",
-          "quarterly.q2.domAviationBig3",
-          "quarterly.q1.domAviationCAAC",
-          "quarterly.q1.domAviationBig3"
+          "quarterly.q2.domAviationBig3"
         ]
       },
       {
         "tag": "risk",
-        "title": "Q2 国际运力缺口扩大至 -14.0%",
-        "body": "Q2 国际航班运力（对比 2019 年）<span class=\"num-highlight\">-14.0%</span>，Q1 -9.6%，缺口反向走阔 4.4 个百分点；国际客运量增速同步从 Q1 +10.3% 降到 <span class=\"num-highlight\">+2.7%</span>，三大航从 +12.8% 降到 +1.2%。运力恢复没有跟上一季度的势头。Q3 的增班节奏决定缺口会不会继续走阔。",
+        "title": "Q3 酒店 RevPAR 转负至 -1.6%",
+        "body": "Q3 酒店 RevPAR 同比 <span class=\"num-highlight\">-1.6%</span>，入住率 <span class=\"num-highlight\">-1.5%</span>、ADR <span class=\"num-highlight\">-0.2%</span>；Q2 为 +2.0%、-0.8% 和 +2.9%。房价由正转负，RevPAR 较 Q2 回落 3.6 个百分点。Q4 若房价继续松动，降幅会加深。",
         "refs": [
-          "quarterly.q2.intlCapacity",
-          "quarterly.q1.intlCapacity",
-          "quarterly.q2.intlAviationCAAC",
-          "quarterly.q1.intlAviationCAAC",
-          "quarterly.q2.intlAviationBig3",
-          "quarterly.q1.intlAviationBig3"
+          "quarterly.q3.hotelRevPAR",
+          "quarterly.q3.hotelOccupancy",
+          "quarterly.q3.hotelADR",
+          "quarterly.q2.hotelRevPAR",
+          "quarterly.q2.hotelOccupancy",
+          "quarterly.q2.hotelADR"
         ]
       },
       {
         "tag": "outlook",
-        "title": "Q3 国内航空能否回正",
-        "body": "三季度覆盖整个暑运，是全年国内出行最集中的一段。关键看国内航空能否摆脱二季度的负增长、酒店 RevPAR 在入住率下滑时能否守住正增长、国际运力缺口会不会继续走阔。旺季弹性能否抵掉二季度的拖累，是全年读数的主要变量。",
+        "title": "Q4 能否接住航空转正",
+        "body": "Q3 国内航空转正、酒店 RevPAR 转负，方向相反。Q4 季度数还没有。下一季要看航空正增长能否留下，以及酒店房价转负会不会延续。",
         "refs": [
-          "quarterly.q2.domAviationCAAC",
-          "quarterly.q2.hotelRevPAR",
-          "quarterly.q2.intlCapacity"
+          "quarterly.q3.domAviationCAAC",
+          "quarterly.q3.hotelRevPAR",
+          "quarterly.q3.hotelADR"
         ]
       }
     ],
     "en": [
       {
         "tag": "highlight",
-        "title": "Q2 hotel RevPAR still positive at +2.0%",
-        "body": "Q2 hotel RevPAR was <span class=\"num-highlight\">+2.0%</span> YoY, with ADR at <span class=\"num-highlight\">+2.9%</span> and occupancy at <span class=\"num-highlight\">-0.8%</span>, slowing from +4.8% in Q1 but not turning negative. All of the growth came from rate while volume was already contracting. If ADR softens in Q3, the risk of RevPAR turning negative is material.",
+        "title": "Q3 domestic aviation turns positive",
+        "body": "Q3 domestic passengers were <span class=\"num-highlight\">+3.8%</span> YoY on the CAAC measure and <span class=\"num-highlight\">+4.7%</span> for the Big 3, versus -5.2% and -6.0% in Q2, swings of 9.0 and 10.7 percentage points. After the second-quarter decline, the quarter is positive again. Q4 is not in; whether the rebound lasts has to wait for the next quarter.",
         "refs": [
-          "quarterly.q2.hotelRevPAR",
-          "quarterly.q2.hotelADR",
-          "quarterly.q2.hotelOccupancy",
-          "quarterly.q1.hotelRevPAR"
-        ]
-      },
-      {
-        "tag": "highlight",
-        "title": "Railway steady across both quarters, Q2 +4.6%",
-        "body": "Q2 railway passenger volume was <span class=\"num-highlight\">+4.6%</span> YoY after <span class=\"num-highlight\">+5.7%</span> in Q1, the only indicator holding above 4% in both quarters of the first half. Aviation swung sharply across those two quarters while railway held the floor for domestic travel. Whether Q3 sustains it depends on trunk-route traffic after the summer season.",
-        "refs": [
-          "quarterly.q2.railway",
-          "quarterly.q1.railway",
-          "quarterly.q2.domAviationCAAC"
-        ]
-      },
-      {
-        "tag": "risk",
-        "title": "Q2 domestic aviation turns negative, a swing above 10pp",
-        "body": "Q2 domestic air passenger volume was <span class=\"num-highlight\">-5.2%</span> YoY on the CAAC measure and <span class=\"num-highlight\">-6.0%</span> for the Big 3, against +5.5% and +5.5% in Q1, swings of 10.7pp and 11.5pp. The traditional second-quarter lull combined with airlines cutting capacity. Whether Q3 returns to growth is the dividing line for the full-year domestic aviation reading.",
-        "refs": [
+          "quarterly.q3.domAviationCAAC",
+          "quarterly.q3.domAviationBig3",
           "quarterly.q2.domAviationCAAC",
-          "quarterly.q2.domAviationBig3",
-          "quarterly.q1.domAviationCAAC",
-          "quarterly.q1.domAviationBig3"
+          "quarterly.q2.domAviationBig3"
         ]
       },
       {
         "tag": "risk",
-        "title": "Q2 international capacity gap widens to -14.0%",
-        "body": "Q2 international flight capacity was <span class=\"num-highlight\">-14.0%</span> versus 2019 against -9.6% in Q1, the gap widening 4.4pp; international passenger growth slowed from +10.3% in Q1 to <span class=\"num-highlight\">+2.7%</span>, and from +12.8% to +1.2% for the Big 3. Capacity restoration did not keep pace with the first quarter's momentum. The pace of added flights in Q3 will decide whether the gap keeps widening.",
+        "title": "Q3 hotel RevPAR turns negative at -1.6%",
+        "body": "Q3 hotel RevPAR was <span class=\"num-highlight\">-1.6%</span> YoY, with occupancy <span class=\"num-highlight\">-1.5%</span> and ADR <span class=\"num-highlight\">-0.2%</span>; Q2 was +2.0%, -0.8% and +2.9%. Rate flipped from positive to negative, and RevPAR fell 3.6 percentage points from Q2. If rate keeps easing in Q4, the decline deepens.",
         "refs": [
-          "quarterly.q2.intlCapacity",
-          "quarterly.q1.intlCapacity",
-          "quarterly.q2.intlAviationCAAC",
-          "quarterly.q1.intlAviationCAAC",
-          "quarterly.q2.intlAviationBig3",
-          "quarterly.q1.intlAviationBig3"
+          "quarterly.q3.hotelRevPAR",
+          "quarterly.q3.hotelOccupancy",
+          "quarterly.q3.hotelADR",
+          "quarterly.q2.hotelRevPAR",
+          "quarterly.q2.hotelOccupancy",
+          "quarterly.q2.hotelADR"
         ]
       },
       {
         "tag": "outlook",
-        "title": "Can domestic aviation return to growth in Q3",
-        "body": "The third quarter covers the entire summer season, the most concentrated stretch of domestic travel demand in the year. The questions are whether domestic aviation can shake off the second quarter's contraction, whether hotel RevPAR can stay positive with occupancy falling, and whether the international capacity gap keeps widening. Whether peak-season strength offsets the second-quarter drag is the main variable for the full-year reading.",
+        "title": "Whether Q4 keeps the aviation rebound",
+        "body": "In Q3 domestic aviation turned positive while hotel RevPAR turned negative. Q4 is not in yet. The next quarter shows whether the aviation gain holds and whether the hotel rate decline continues.",
         "refs": [
-          "quarterly.q2.domAviationCAAC",
-          "quarterly.q2.hotelRevPAR",
-          "quarterly.q2.intlCapacity"
+          "quarterly.q3.domAviationCAAC",
+          "quarterly.q3.hotelRevPAR",
+          "quarterly.q3.hotelADR"
         ]
       }
     ]

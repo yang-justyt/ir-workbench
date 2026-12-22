@@ -1,0 +1,87 @@
+{
+  "domain": "industry-data",
+  "period": "2026-12-12",
+  "created": "2026-12-21T01:41:10+00:00",
+  "updated": "2026-12-22T02:38:57+00:00",
+  "steps": {
+    "merge": {
+      "state": "done",
+      "at": "2026-12-21T01:41:10+00:00",
+      "result": {
+        "dataUpdate": "2026-12-12",
+        "added": 132,
+        "changed": 0,
+        "cleared": 0,
+        "dropped": 0,
+        "changedPeriods": [
+          "weekly",
+          "monthly",
+          "quarterly"
+        ],
+        "insightsDraft": "/home/ubuntu/ir-workbench/scratch/insights-draft-weekly-monthly-quarterly-2026-12-21T01-41-10.json"
+      }
+    },
+    "dashboard": {
+      "state": "done",
+      "at": "2026-12-22T02:38:57+00:00",
+      "note": "指标有新变化：weekly、monthly、quarterly",
+      "result": {
+        "step_complete": true
+      }
+    },
+    "insights": {
+      "state": "done",
+      "at": "2026-12-22T02:38:57+00:00",
+      "note": "指标有新变化：weekly、monthly、quarterly",
+      "result": {
+        "periods": [
+          "weekly",
+          "monthly",
+          "quarterly"
+        ]
+      }
+    },
+    "feishu": {
+      "state": "skipped",
+      "at": "2026-12-21T01:41:10+00:00",
+      "note": "飞书多维表暂不使用；需要时再单独同步"
+    },
+    "publish": {
+      "state": "pending",
+      "at": "2026-12-21T01:41:10+00:00",
+      "note": "指标有新变化：weekly、monthly、quarterly"
+    }
+  },
+  "inputs": {
+    "workbook": {
+      "path": "/home/ubuntu/ir-workbench/data/workbooks/国内行业数据_1214.xlsx",
+      "sha256": "edf2e41834c2222d2e35547dd5139edf8949883c60075796784df5a7b783f515",
+      "at": "2026-12-21T01:41:10+00:00"
+    }
+  },
+  "outputs": {
+    "data_js": {
+      "path": "/home/ubuntu/ir-workbench/dashboard/travel/data.js",
+      "sha256": "bc60936c250995926fdb3e2e7d22c4ed9c0acad7a96f2d58feaa70149fc75853",
+      "at": "2026-12-22T02:38:57+00:00"
+    },
+    "insights_js": {
+      "path": "/home/ubuntu/ir-workbench/dashboard/travel/insights.js",
+      "sha256": "420e2ecc9f3b3845423391a8eafab01e335fbaa9c14e21238dbb56a2bf020675",
+      "at": "2026-12-22T02:38:57+00:00"
+    },
+    "insights_canonical": {
+      "path": "/home/ubuntu/ir-workbench/data/canonical/travel-insights.json",
+      "sha256": "2c0cc55353a43aa1ddb1bee5f63c00740c2bb48a5de90915ffb9a30435583532",
+      "at": "2026-12-22T02:38:57+00:00"
+    }
+  },
+  "notes": [],
+  "order": [
+    "merge",
+    "dashboard",
+    "insights",
+    "feishu",
+    "publish"
+  ]
+}
