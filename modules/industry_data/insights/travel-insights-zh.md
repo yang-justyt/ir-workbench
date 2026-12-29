@@ -1,10 +1,10 @@
 ---
 title: 旅游行业数据看板 · 洞察
 lang: zh
-basedOnTravelJsonUpdatedAt: 2026-12-12
+basedOnTravelJsonUpdatedAt: 2026-12-19
 confirmedAt:
-  weekly: 2026-12-22
-  monthly: 2026-12-22
+  weekly: 2026-12-29
+  monthly: 2026-12-29
   quarterly: 2026-12-22
 stale: none
 source: data/canonical/travel-insights.json
@@ -12,41 +12,47 @@ source: data/canonical/travel-insights.json
 
 # 旅游行业数据看板 · 洞察
 
-> 数据截至 **2026-12-12**；由 `travel-insights.json` 投影生成，供简报/飞书等复用。
+> 数据截至 **2026-12-19**；由 `travel-insights.json` 投影生成，供简报/飞书等复用。
 
 ## 周度
 
 ### 亮点
 
-#### 酒店 RevPAR 仍为正，增速放缓
+#### 酒店房价连续三周为正
 
-11/29–12/5 酒店 RevPAR 同比 **+2.2%**，ADR **+3.0%**，入住率 **-0.8%**；前一周 11/22–11/28 为 +4.9%、+2.9% 和 +1.9%。房价仍为正，入住率已经转负，RevPAR 增速较前一周放缓 2.7 个百分点。12/6–12/12 的酒店周度还没进来，下一周看正增长能否留下。
+12/13–12/19 酒店 ADR 同比 **+1.6%**，前两周 12/6–12/12 和 11/29–12/5 分别为 +4.3% 和 +3.0%。三周房价都还是正的，但最新一周涨幅从前一周的 +4.3% 收窄到 +1.6%。下一周看房价能否继续留在正增长。
 
-*引用：weekly.hotelRevPAR@11/29-12/5；weekly.hotelADR@11/29-12/5；weekly.hotelOccupancy@11/29-12/5；weekly.hotelRevPAR@11/22-11/28；weekly.hotelADR@11/22-11/28；weekly.hotelOccupancy@11/22-11/28*
+*引用：weekly.hotelADR@12/13-12/19；weekly.hotelADR@12/6-12/12；weekly.hotelADR@11/29-12/5*
 
 ### 风险
 
-#### 国内航空三周量跌，票价仍高
+#### 酒店 RevPAR 转负至 -0.7%
 
-12/6–12/12 国内航空客运量同比 **-6.0%**，客运航班量 **-7.0%**，机票票价 **+13.0%**。11/29–12/5 为 -7.0%、-8.0% 和 +13.0%，11/22–11/28 为 -5.0%、-6.0% 和 +15.0%。近三周客运量都在 -5% 到 -7%，票价保持两位数上涨。下一周看客运量跌幅能否收窄。
+12/13–12/19 酒店 RevPAR 同比 **-0.7%**，入住率 **-2.2%**，ADR **+1.6%**。前一周 12/6–12/12 为 +3.0%、-1.3% 和 +4.3%。入住率跌幅扩大、房价涨幅收窄，RevPAR 由正转负。下一周看入住率跌幅能否收住。
 
-*引用：weekly.aviationPax@12/6-12/12；weekly.aviationFlight@12/6-12/12；weekly.aviationTicket@12/6-12/12；weekly.aviationPax@11/29-12/5；weekly.aviationFlight@11/29-12/5；weekly.aviationTicket@11/29-12/5；weekly.aviationPax@11/22-11/28；weekly.aviationTicket@11/22-11/28*
+*引用：weekly.hotelRevPAR@12/13-12/19；weekly.hotelOccupancy@12/13-12/19；weekly.hotelADR@12/13-12/19；weekly.hotelRevPAR@12/6-12/12；weekly.hotelOccupancy@12/6-12/12；weekly.hotelADR@12/6-12/12*
+
+#### 国内航空客运量跌幅扩至 -8.0%
+
+12/13–12/19 国内航空客运量同比 **-8.0%**，客运航班量 **-8.0%**，机票票价 **+12.0%**。前两周客运量为 -6.0% 和 -7.0%，票价为 +13.0% 和 +13.0%。12 月 15 日中东部暴雪冻雨落在这一周内，七家机场当天取消 592 架次。下一周看客运量跌幅能否从 -8.0% 收回。
+
+*引用：weekly.aviationPax@12/13-12/19；weekly.aviationFlight@12/13-12/19；weekly.aviationTicket@12/13-12/19；weekly.aviationPax@12/6-12/12；weekly.aviationTicket@12/6-12/12；weekly.aviationPax@11/29-12/5*
 
 ### 展望
 
-#### 酒店补数后能否跟上航空的量跌
+#### 酒店和航空下一周能否收窄跌幅
 
-酒店最新读数停在 11/29–12/5，RevPAR 仍为正、入住率已转负；航空已经看到 12/6–12/12，客运量连续三周为负。随后要看酒店补上这一周后 RevPAR 是否守住，以及航空客运量能否从 -6.0% 附近收回。
+最新一周酒店 RevPAR 为 -0.7%，前一周还是 +3.0%；航空客运量连续四周为负，最新一周到 -8.0%。下一周看酒店入住率和航空客运量的跌幅能否收窄。
 
-*引用：weekly.hotelRevPAR@11/29-12/5；weekly.hotelOccupancy@11/29-12/5；weekly.aviationPax@12/6-12/12；weekly.aviationPax@11/29-12/5；weekly.aviationPax@11/22-11/28*
+*引用：weekly.hotelRevPAR@12/13-12/19；weekly.hotelRevPAR@12/6-12/12；weekly.aviationPax@12/13-12/19；weekly.aviationPax@12/6-12/12*
 
 ## 月度
 
 ### 亮点
 
-#### 11 月酒店 RevPAR 加快至 +4.7%
+#### 11 月酒店 RevPAR 为 +3.7%
 
-11 月酒店 RevPAR 同比 **+4.7%**，入住率 **+1.5%**、ADR **+3.2%**；10 月为 +1.2%、+0.7% 和 +0.7%。量价一起加快，房价贡献更大。12 月月度还没进来，要看这个加快能否留在完整月里。
+11 月酒店 RevPAR 同比 **+3.7%**，入住率 **+0.5%**，ADR **+3.1%**。10 月为 +1.2%、+0.7% 和 +0.7%。11 月仍快于 10 月，增长主要来自房价。12 月酒店月度还没出来。
 
 *引用：monthly.hotelRevPAR@11月；monthly.hotelOccupancy@11月；monthly.hotelADR@11月；monthly.hotelRevPAR@10月；monthly.hotelOccupancy@10月；monthly.hotelADR@10月*
 
@@ -68,7 +74,7 @@ source: data/canonical/travel-insights.json
 
 #### 11 月航空月度是否跟上酒店
 
-11 月酒店 RevPAR 已到 +4.7%，同月航空和铁路月度仍空着；10 月国内航空已经转负。下一期完整月度要看航空是跟着酒店修复，还是把 10 月的转负延续下去。
+11 月酒店 RevPAR 为 +3.7%，同月航空和铁路月度仍空着；10 月国内航空已经转负。下一期完整月度要看航空是跟着酒店修复，还是把 10 月的转负延续下去。
 
 *引用：monthly.hotelRevPAR@11月；monthly.domAviationCAAC@10月；monthly.domAviationBig3@10月*
 
